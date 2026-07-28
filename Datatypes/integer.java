@@ -12,5 +12,4 @@ public class integer {
         double c = sc.nextDouble();
         System.out.println("This is my double value:"+c);
     }
-    
 }
