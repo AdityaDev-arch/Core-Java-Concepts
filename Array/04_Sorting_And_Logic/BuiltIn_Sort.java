@@ -1,5 +1,5 @@
 import java.util.*;
-public class sortfunction{
+public class BuiltIn_Sort{
     public static void main(String[] args)
     {
         int[] numbers = {23,45,12,77,67};
