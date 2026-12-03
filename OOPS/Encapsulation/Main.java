@@ -1,7 +1,7 @@
 class BankAccount{
-    private int balance;
+    private  double balance;
 
-    public int getBalance(){
+    public double getBalance(){
         return balance;
     }
     public void setBalance(double amount){

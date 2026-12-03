@@ -1,6 +1,6 @@
 
 
-class encap{
+class Encap{
     private int age; //private variable age, can only be accessed within the class encap
 
     //public getter method to access the private variable age
@@ -22,7 +22,7 @@ class encap{
 public class ExampleOne {
     public static void main(String[] args)
     {
-        encap obj = new encap();
+        Encap obj = new Encap();
         obj.setAge(20);
         int age1 = obj.getAge();
         System.out.println("Age is: "+age1);
